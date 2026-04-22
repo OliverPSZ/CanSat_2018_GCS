@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<MemoryEntryNewSkipAndRangeFrequency xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SkipFrequencyArray />
+  <FrequencyRange>
+    <MemoryEntryFrequencyRange>
+      <StepSize>1000</StepSize>
+      <FilterBandwidth>1000</FilterBandwidth>
+      <LastSize>
+        <Width>0</Width>
+        <Height>0</Height>
+      </LastSize>
+      <LastLocation>
+        <X>0</X>
+        <Y>0</Y>
+      </LastLocation>
+      <StartFrequency>433000000</StartFrequency>
+      <EndFrequency>434500000</EndFrequency>
+      <RangeName>A1</RangeName>
+      <RangeDetectorType>NFM</RangeDetectorType>
+    </MemoryEntryFrequencyRange>
+  </FrequencyRange>
+  <NewFrequency />
+  <LastSizeScreen>
+    <Width>0</Width>
+    <Height>0</Height>
+  </LastSizeScreen>
+  <LastLocationScreen>
+    <X>0</X>
+    <Y>0</Y>
+  </LastLocationScreen>
+  <LastSizeMultiSelect>
+    <Width>0</Width>
+    <Height>0</Height>
+  </LastSizeMultiSelect>
+  <LastLocationMultiSelect>
+    <X>0</X>
+    <Y>0</Y>
+  </LastLocationMultiSelect>
+</MemoryEntryNewSkipAndRangeFrequency>

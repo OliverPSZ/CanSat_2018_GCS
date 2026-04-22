@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<ArrayOfMemoryEntry xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <MemoryEntry>
+    <IsFavourite>false</IsFavourite>
+    <Name>93.700 MHz WFM</Name>
+    <GroupName>Misc</GroupName>
+    <Frequency>93700000</Frequency>
+    <DetectorType>WFM</DetectorType>
+    <Shift>0</Shift>
+    <FilterBandwidth>250000</FilterBandwidth>
+  </MemoryEntry>
+</ArrayOfMemoryEntry>
